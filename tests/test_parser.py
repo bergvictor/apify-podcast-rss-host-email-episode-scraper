@@ -113,3 +113,23 @@ def test_detect_hosting_platform() -> None:
     assert detect_hosting_platform("https://feeds.megaphone.fm/show") == "Megaphone"
     assert detect_hosting_platform("https://custom.fm/rss", "", "https://dts.podtrac.com/redirect.mp3/anchor.fm/s/1.mp3") == "Spotify / Anchor"
     assert detect_hosting_platform("https://example.org/feed.xml") == "Custom / Self-Hosted"
+
+
+def test_content_encoded_email_and_sponsor_extraction() -> None:
+    xml = b"""<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Content Encoded Show</title>
+    <item>
+      <title>Ep 1</title>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Short summary</description>
+      <content:encoded><![CDATA[<p>Brought to you by Acme. Reach hosts at sponsors@encodedshow.io</p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>"""
+    row = parse_rss_feed(xml, "https://encodedshow.io/feed", now=datetime(2026, 12, 12, 12, 0, tzinfo=timezone.utc))
+    assert row["ok"] is True
+    assert row["hostEmail"] == "sponsors@encodedshow.io"
+    assert row["emailSource"] == "episode_description"
+    assert row["hasSponsorSignals"] is True

@@ -11,6 +11,7 @@ from typing import Any
 ITUNES_NS = "http://www.itunes.com/dtds/podcast-1.0.dtd"
 PODCAST_NS = "https://podcastindex.org/namespace/1.0"
 GPLAY_NS = "http://www.google.com/schemas/play-podcasts/1.0"
+CONTENT_NS = "http://purl.org/rss/1.0/modules/content/"
 
 EMAIL_RE = re.compile(r"[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,24}")
 TAG_RE = re.compile(r"<[^>]+>")
@@ -246,11 +247,13 @@ def parse_rss_feed(
 
         if idx < max(episodes_limit, 3):
             ep_desc_raw = _find_text(item, "description", f"{{{ITUNES_NS}}}summary")
-            sponsor_blobs.append(ep_desc_raw)
+            ep_content_raw = _find_text(item, f"{{{CONTENT_NS}}}encoded")
+            ep_blob = f"{ep_desc_raw} {ep_content_raw}".strip()
+            sponsor_blobs.append(ep_blob)
             if audio_url:
                 sponsor_blobs.append(audio_url)
             if not host_email:
-                found = _valid_email(ep_desc_raw, allow_platform_domain=False)
+                found = _valid_email(ep_blob, allow_platform_domain=False)
                 if found:
                     host_email = found
                     email_source = "episode_description"
