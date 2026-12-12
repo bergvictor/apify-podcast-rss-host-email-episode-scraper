@@ -1,5 +1,8 @@
 # Podcast Host Email, RSS Feed & Episode Scraper (n8n / MCP)
 
+
+[![Watch 45s Live Demo on YouTube](https://img.youtube.com/vi/HSMdpsHGC-I/maxresdefault.jpg)](https://youtu.be/HSMdpsHGC-I)
+> **Watch the live walkthrough:** [How to Scrape Podcast Host Emails & RSS Feeds Automatically (No Proxies | n8n + MCP Demo)](https://youtu.be/HSMdpsHGC-I)
 Fast, **zero-proxy** Apple Podcasts & RSS feed extractor for **PR agencies, B2B guest-booking teams, podcast sponsors, AI audio/RAG pipelines, n8n / Make workflows, and MCP agents**. Discover shows by keyword or parse direct RSS URLs to extract verified `<itunes:owner>` host emails, active status, hosting platform, sponsor signals, MP3 audio URLs, and `<podcast:transcript>` links — priced at **`$0.005` per podcast (`$5/1k`)**.
 
 ## Why teams use this Actor
