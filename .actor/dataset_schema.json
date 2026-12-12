@@ -1,0 +1,38 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "Podcast Leads & RSS Overview",
+      "transformation": {
+        "fields": [
+          "podcastTitle",
+          "hostName",
+          "hostEmail",
+          "isActive",
+          "episodeCount",
+          "latestEpisodeDate",
+          "hostingPlatform",
+          "hasSponsorSignals",
+          "websiteUrl",
+          "feedUrl"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "podcastTitle": { "label": "Podcast", "format": "text" },
+          "hostName": { "label": "Host / Owner", "format": "text" },
+          "hostEmail": { "label": "Host Email", "format": "text" },
+          "isActive": { "label": "Active (<=60d)", "format": "boolean" },
+          "episodeCount": { "label": "Episodes", "format": "number" },
+          "latestEpisodeDate": { "label": "Latest Episode", "format": "text" },
+          "hostingPlatform": { "label": "Host Platform", "format": "text" },
+          "hasSponsorSignals": { "label": "Sponsors", "format": "boolean" },
+          "websiteUrl": { "label": "Website", "format": "link" },
+          "feedUrl": { "label": "RSS Feed", "format": "link" }
+        }
+      }
+    }
+  }
+}

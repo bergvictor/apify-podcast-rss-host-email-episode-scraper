@@ -1,0 +1,19 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Podcast Host Email & RSS Episode Scraper Output",
+  "description": "Structured B2B podcast lead and RSS episode dataset including hostEmail, hostName, websiteUrl, hostingPlatform, isActive, daysSinceLastEpisode, hasSponsorSignals, episodeCount, and recentEpisodes with audioUrl and transcriptUrl.",
+  "properties": {
+    "podcasts": {
+      "type": "string",
+      "title": "Extracted podcasts",
+      "description": "Dataset items with podcast metadata, verified RSS host emails, activity metrics, and recent episodes.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    },
+    "summary": {
+      "type": "string",
+      "title": "Run summary",
+      "description": "OUTPUT record with total, ok, withEmail, active, and failed counts.",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/OUTPUT"
+    }
+  }
+}

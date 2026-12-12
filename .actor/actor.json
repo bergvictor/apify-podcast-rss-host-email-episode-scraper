@@ -1,0 +1,19 @@
+{
+  "actorSpecification": 1,
+  "name": "podcast-rss-host-email-episode-scraper",
+  "title": "Podcast Host Email, RSS Feed & Episode Scraper (n8n/MCP)",
+  "description": "Fast zero-proxy Apple Podcasts & RSS feed extractor for PR agencies, podcast sponsors, guest booking, n8n, and MCP agents. Extracts verified host emails (<itunes:email>), active status, hosting platform, sponsor signals, MP3 audio URLs, and <podcast:transcript> links at $0.005/podcast.",
+  "version": "1.0",
+  "buildTag": "latest",
+  "minMemoryMbytes": 256,
+  "maxMemoryMbytes": 4096,
+  "defaultMemoryMbytes": 512,
+  "dockerfile": "../Dockerfile",
+  "dockerContextDir": "../",
+  "readme": "../README.md",
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  }
+}

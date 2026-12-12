@@ -1,0 +1,11 @@
+{
+  "searchTerms": [
+    "artificial intelligence"
+  ],
+  "country": "US",
+  "maxResultsPerTerm": 5,
+  "episodesPerPodcast": 2,
+  "onlyWithEmail": false,
+  "onlyActiveDays": 0,
+  "maxConcurrency": 5
+}

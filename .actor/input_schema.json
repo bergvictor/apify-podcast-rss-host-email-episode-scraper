@@ -1,0 +1,66 @@
+{
+  "title": "Podcast Host Email & RSS Episode Scraper Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "searchTerms": {
+      "title": "Podcast search keywords",
+      "type": "array",
+      "description": "Search Apple Podcasts by topic, niche, or show name (e.g. ['artificial intelligence', 'saas marketing']).",
+      "editor": "stringList",
+      "default": ["artificial intelligence"],
+      "prefill": ["artificial intelligence"]
+    },
+    "feedUrls": {
+      "title": "Direct RSS feed URLs (optional)",
+      "type": "array",
+      "description": "Parse specific podcast RSS feed URLs directly (useful for episode monitoring & AI audio/RAG pipelines).",
+      "editor": "stringList",
+      "default": []
+    },
+    "country": {
+      "title": "Apple Podcasts country code",
+      "type": "string",
+      "description": "Two-letter ISO country code for Apple Podcasts search (e.g. US, GB, NO, SE, DK, DE).",
+      "editor": "textfield",
+      "default": "US"
+    },
+    "maxResultsPerTerm": {
+      "title": "Max podcasts per search term",
+      "type": "integer",
+      "description": "Maximum podcasts to fetch per keyword (1-200).",
+      "default": 10,
+      "minimum": 1,
+      "maximum": 200
+    },
+    "episodesPerPodcast": {
+      "title": "Recent episodes per podcast",
+      "type": "integer",
+      "description": "How many recent episodes (title, date, duration, audio MP3 URL, transcript URL) to include per podcast (0-50).",
+      "default": 5,
+      "minimum": 0,
+      "maximum": 50
+    },
+    "onlyWithEmail": {
+      "title": "Only return podcasts with host email",
+      "type": "boolean",
+      "description": "Skip podcasts where no host/owner contact email is found in the RSS feed.",
+      "default": false
+    },
+    "onlyActiveDays": {
+      "title": "Only active within N days (0 = all)",
+      "type": "integer",
+      "description": "Exclude dormant podcasts that have not published an episode within the last N days (e.g. 90). Set 0 to include all.",
+      "default": 0,
+      "minimum": 0,
+      "maximum": 3650
+    },
+    "maxConcurrency": {
+      "title": "Max concurrent RSS requests",
+      "type": "integer",
+      "default": 10,
+      "minimum": 1,
+      "maximum": 25
+    }
+  }
+}
