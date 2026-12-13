@@ -73,4 +73,5 @@ Fast, **zero-proxy** Apple Podcasts & RSS feed extractor for **PR agencies, B2B 
 - [Shopify Store Product, Price, Discount & Stock Scraper](https://apify.com/vimplement/shopify-store-product-catalog-monitor) — Fast DTC price, discount & stock monitor (`$1/1k`).
 - [PDF & Document to Markdown](https://apify.com/vimplement/document-to-markdown) — OCR + clean document conversion.
 - [Career Site Job Scraper](https://apify.com/vimplement/career-site-jobs) — Direct ATS career page job extractor.
-- [Free n8n Workflows & Claude/Cursor MCP Configs](https://github.com/bergvictor/vimplement-mcp-toolkit) — Copy-paste MCP server setup & 5 importable n8n JSON templates for all 9 Actors.
+- [Free n8n Workflows & Claude/Cursor MCP Configs](https://github.com/bergvictor/vimplement-mcp-toolkit) — Ready-to-import n8n workflows & MCP configs for all 14 zero-proxy Actors.
+- [10 Free Live Browser Checkers](https://vimplement-tools.pages.dev) — Zero-signup live checkers across all vimplement data tools.

@@ -29,6 +29,7 @@
       "title": "Max podcasts per search term",
       "type": "integer",
       "description": "Maximum podcasts to fetch per keyword (1-200).",
+      "prefill": 5,
       "default": 10,
       "minimum": 1,
       "maximum": 200
@@ -37,6 +38,7 @@
       "title": "Recent episodes per podcast",
       "type": "integer",
       "description": "How many recent episodes (title, date, duration, audio MP3 URL, transcript URL) to include per podcast (0-50).",
+      "prefill": 2,
       "default": 5,
       "minimum": 0,
       "maximum": 50
@@ -45,6 +47,7 @@
       "title": "Only return podcasts with host email",
       "type": "boolean",
       "description": "Skip podcasts where no host/owner contact email is found in the RSS feed.",
+      "prefill": true,
       "default": false
     },
     "onlyActiveDays": {
