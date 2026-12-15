@@ -66,15 +66,15 @@ Fast, **zero-proxy** Apple Podcasts & RSS feed extractor for **PR agencies, B2B 
 
 ## Official Global MCP Registry & Interactive Setup Hubs
 
-Connect this Actor alongside all **20 Zero-Proxy Apify APIs** in seconds:
+Connect this Actor alongside all **22 Zero-Proxy Apify APIs** in seconds:
 
 - **Official Global MCP Registry:** [`io.github.bergvictor/vimplement-mcp-toolkit`](https://registry.modelcontextprotocol.io/v0/servers?search=vimplement) — live listing in the official Model Context Protocol Registry.
 - **Interactive MCP Config Generator:** [vimplement-tools.pages.dev/mcp-server/](https://vimplement-tools.pages.dev/mcp-server/) — 1-click copy configs for Claude Desktop, Cursor, VS Code, Windsurf, and n8n.
-- **20 Free Importable n8n Workflows:** [vimplement-tools.pages.dev/n8n-templates/](https://vimplement-tools.pages.dev/n8n-templates/) — 1-click copy or download ready-to-import JSON templates (also on [GitHub](https://github.com/bergvictor/vimplement-mcp-toolkit)).
-- **19 Free Live Browser Tools:** [vimplement-tools.pages.dev](https://vimplement-tools.pages.dev) — zero-signup browser checkers including our [Live Podcast RSS & Host Email Finder](https://vimplement-tools.pages.dev/podcast-email-finder/).
-- **Done-For-You 48h Pipeline Setup (`$299` flat):** [Book a custom Slack / HubSpot / Clay / n8n setup](https://www.vimplement.com/en/book?need=weekly-workflow&service=aiAutomation) — live in 48 hours, fixed price, no retainers.
+- **21 Free Importable n8n Workflows:** [vimplement-tools.pages.dev/n8n-templates/](https://vimplement-tools.pages.dev/n8n-templates/) — 1-click copy or download ready-to-import JSON templates (also on [GitHub](https://github.com/bergvictor/vimplement-mcp-toolkit)).
+- **20 Free Live Browser Tools:** [vimplement-tools.pages.dev](https://vimplement-tools.pages.dev) — zero-signup browser checkers including our [Live Podcast RSS & Host Email Finder](https://vimplement-tools.pages.dev/podcast-email-finder/).
+- **Done-For-You 48h Pipeline Setup (`$299` flat):** [Book a custom Slack / HubSpot / Clay / n8n setup](https://vimplement-tools.pages.dev/dfy-setup/) — live in 48 hours, fixed price, no retainers.
 
-## More Fast Zero-Proxy APIs by vimplement (20 Total)
+## More Fast Zero-Proxy APIs by vimplement (22 Total)
 - [B2B Email Verifier: MX, SPF, DMARC & Provider Check](https://apify.com/vimplement/b2b-email-mx-smtp-deliverability-verifier) — Verify extracted podcast host emails before sending (`$3/1k`).
 - [Website Contact, Ad Pixel & Tech Stack Enricher](https://apify.com/vimplement/website-contact-pixel-tech-enricher) — Enrich podcast websites with phones, socials, ad pixels & tech stack (`$5/1k`).
 - [AI Search (GEO) & llms.txt Readiness Auditor](https://apify.com/vimplement/ai-search-geo-llms-txt-readiness-auditor) — Audit `GPTBot`/`ClaudeBot`, `/llms.txt`, sitemaps & Schema (`$5/1k`).
@@ -83,4 +83,4 @@ Connect this Actor alongside all **20 Zero-Proxy Apify APIs** in seconds:
 - [Shopify Store Product, Price, Discount & Stock Scraper](https://apify.com/vimplement/shopify-store-product-catalog-monitor) — Fast DTC price, discount & stock monitor (`$1/1k`).
 - [PDF & Document to Markdown](https://apify.com/vimplement/document-to-markdown) — OCR + clean document conversion.
 - [Career Site Job Scraper](https://apify.com/vimplement/career-site-jobs) — Direct ATS career page job extractor.
-- [Browse all 20 Zero-Proxy Apify APIs](https://apify.com/vimplement) — Podcast RSS, B2B lead gen, AI Search GEO, ATS jobs, SEC Form 13F/4/D, USASpending, SAM.gov, Federal Register, OpenFDA, EU TED & ClinicalTrials.
+- [Browse all 22 Zero-Proxy Apify APIs](https://apify.com/vimplement) — Podcast RSS, B2B lead gen, AI Search GEO, ATS jobs, SEC Form 13F/4/D, USASpending, SAM.gov, Federal Register, OpenFDA, EU TED & ClinicalTrials.
